@@ -1,10 +1,27 @@
-# Credits and rights
+# Credits and usage settings
 
-- Original model: Clove | Valorant — ILilMitch, Sketchfab.
-- Original asset license: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), according to the source GLB metadata reported in the QA document.
-- Repository maintainer: Gr1Zi.
-- Character Clove and VALORANT: Riot Games.
+[Clove | Valorant](https://sketchfab.com/3d-models/clove-valorant-c635554bd74145c88f06101e9d297f61) by [ILilMitch](https://sketchfab.com/ILilMitch) is the source credited in the file. The embedded source metadata names [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The original Sketchfab listing could not be independently confirmed.
 
-Adaptation changes include skeleton, mesh, eyes, facial expressions, materials and physics. The original source GLB was reported as preserved unchanged during development; it is not included in this repository.
+The adaptation changes the skeleton, mesh, eyes, facial expressions, materials and spring physics. Version 1.1 adds a waist collision reference for the backpack charm and losslessly repacks the images. The original GLB is not included. [Gr1Zi](https://github.com/Gr1Zi) maintains this repository.
 
-This is an unofficial fan project, not affiliated with or endorsed by Riot Games. The original Sketchfab asset URL and licensing metadata have not been independently verified. No blanket license is asserted over Riot Games intellectual property or other third-party assets. The original asset's attribution and license obligations remain applicable.
+## Included avatar
+
+The [VRM 1.0 metadata](https://github.com/vrm-c/vrm-specification/blob/master/specification/VRMC_vrm-1.0/meta.md) for the adapted file retains these settings.
+
+| Field | Value |
+|---|---|
+| avatarPermission | everyone |
+| commercialUsage | personalNonProfit |
+| creditNotation | required |
+| allowRedistribution | false |
+| modification | allowModification |
+
+The file includes both the [VRM Public License](https://vrm.dev/licenses/1.0/) and a CC BY link. These settings describe the supplied avatar. They do not change the license of the original contributions, confer rights to Riot assets or establish permission to redistribute the adaptation. Check with the relevant rights holders before republishing or integrating it into an app.
+
+## Riot Games
+
+Clove for Astra was created under Riot Games' [Legal Jibber Jabber](https://www.riotgames.com/en/legal) policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.
+
+## Использование
+
+Автор исходной модели — ILilMitch. Ссылка на CC BY 4.0 взята из метаданных исходника. В готовом файле VRM отдельно указаны обязательное указание авторства, личное некоммерческое использование и разрешение на изменение без дальнейшего распространения. Эти настройки не меняют права на исходные материалы. Публичный доступ к репозиторию сам по себе не подтверждает разрешение на повторную публикацию или интеграцию в приложение.

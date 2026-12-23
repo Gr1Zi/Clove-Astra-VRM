@@ -1,57 +1,54 @@
-# Clove — Astra VRM
+# Clove for Astra
 
-Unofficial fan-made adaptation of Clove from VALORANT for Astra, using VRM 1.0.
+**Avatar 1.1 · VRM 1.0** &nbsp; [Русский](#русский) · [Blender](https://github.com/Gr1Zi/Clove-Astra-VRM/raw/refs/heads/main/Source/Clove.blend) · [Motion preview](Preview/Clove-motion.mp4) · [Changelog](CHANGELOG.md)
 
-![Clove preview](Preview/Clove.png)
+[**Download Clove 1.1 (ZIP)**](https://github.com/Gr1Zi/Clove-Astra-VRM/raw/refs/heads/main/Models/Clove.vrm.zip) · [Full project](https://github.com/Gr1Zi/Clove-Astra-VRM/archive/refs/heads/main.zip)
 
-## Downloads
+Extract **Clove.vrm** before importing it. The standalone ZIP contains just the avatar with its textures.
 
-| Asset | Link |
+![Clove portrait and six expressions from the original test](Preview/Clove.png)
+
+Clove for Astra was created under Riot Games' [Legal Jibber Jabber](https://www.riotgames.com/en/legal) policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.
+
+### Install and verify
+
+1. Unzip `Models/Clove.vrm.zip` and import `Clove.vrm` through Astra’s avatar picker.
+2. Select Clove. Check that the engine reports `ready`, then enable hair and clothing physics.
+3. Try a voice sample and the five emotions. Check the backpack charm during a lean and squat. In 1.1 its spring chain references both the backpack and waist colliders.
+
+For the interactive report, extract the full project and open [Tests/Clove-tests.html](Tests/Clove-tests.html) locally. Keep the four folders together so the video and downloads work. The report is in Russian. [Checksums](SHA256SUMS) cover the distributed files.
+
+| Feature | Value |
 |---|---|
-| VRM avatar | [Download Clove.vrm](https://github.com/Gr1Zi/Clove-Astra-VRM/raw/main/Models/Clove.vrm) |
-| Blender project | [Download Clove.blend](https://github.com/Gr1Zi/Clove-Astra-VRM/raw/main/Source/Clove.blend) |
-| Motion demonstration | [Video](Preview/Clove-motion.mp4) |
-| Interactive QA report | [Download HTML](https://github.com/Gr1Zi/Clove-Astra-VRM/raw/main/Tests/Clove-tests.html) |
-| Complete package | [ZIP](https://github.com/Gr1Zi/Clove-Astra-VRM/archive/refs/heads/main.zip) |
+| Rig | 54 humanoid bones, 104 skin joints |
+| Face | 72 active expressions plus neutral, bone-based gaze |
+| Physics | 17 chains, 33 moving links, 9 referenced colliders |
+| Geometry | 8 meshes, 63,776 vertices, 110,276 triangles |
+| Height and skinning | 1.72 m including hair, up to 4 weights per vertex |
+| Images | 4 embedded textures and a portrait |
 
-## Specifications
+### What was tested
 
-| Parameter | Value |
-|---|---|
-| Format | VRM 1.0 |
-| Humanoid bones | 54 |
-| Active expressions | 72 |
-| Spring bone chains | 17 (33 movable links, 9 colliders) |
-| Vertices / triangles | 63,776 / 110,276 |
-| Meshes | 8 |
-| Height | 1.72 m |
-| Skin weights | Up to 4 per vertex |
-| Textures | Embedded |
-| Authoring | Blender 5.3.1, VRM Add-on 4.10.7 |
+**1.1** · Checked the mesh data, skin weights, bind matrices, expression bindings, all nine collider references and the matching Blender project data. Imported the glTF geometry and rig in Blender 4.3.2. The new waist collision still needs a live motion check in Astra. The updated source scene has not been reopened in Blender 5.3.1.
 
-## Astra compatibility
+**1.0** · The original [test build](https://github.com/Gr1Zi/Clove-Astra-VRM/tree/4b3938ba59de36b2c3ba2b7b1d5d9f4cc383923c) loaded in Astra. The report covers five emotions and speech-driven mouth movement. Separate three-vrm 3.7.0 tests covered 48 clips and 10 additional checks across 5,514 frames. The original glTF Validator run reported zero errors and warnings. Built-in FBX clips, camera tracking, individual phonemes and precise latency were outside that test. Deep bends may cause clipping. Spring limits depend on runtime support.
 
-According to the supplied QA report dated 23 December 2026, the final VRM was installed in Astra, selected as the active avatar and loaded with engine status ready. The installed file was verified byte-for-byte against the final build. Five basic emotions and speech-driven mouth movement were tested in Astra. Hair and clothing physics were enabled. The normal animation settings were restored after testing.
-
-Independent three-vrm 3.7.0 testing covered 48 local animation clips plus 10 additional tests, totaling 5,514 frames; no invalid bone matrix values were reported. glTF Validator reported zero errors and zero warnings. VRM extensions were additionally schema-checked.
-
-Limitations: exact phoneme synchronization, camera face tracking and latency were not tested. Deep bends may cause local mesh intersections; spring bone limits depend on runtime support. Built-in FBX animations were not included in the 48-clip test.
-
-## Installation
-
-Download Clove.vrm and import it using Astra's avatar installation interface, then select Clove and check that the engine is ready. Enable physics and configure animation settings as desired. For editing, open Clove.blend in Blender with the VRM Add-on. Open the downloaded HTML report locally; it contains the detailed test results.
-
-Reported SHA-256:
-`f688e3a7c4abe895285d699b305d1b9aacc75adfcaff76a46ba2bd5756c40d92`
+For editing, use the original toolchain, Blender 5.3.1 and VRM Add-on 4.10.7. Frame 0 is the T-pose. Frames 1–781 cover expressions and movement. See the in-project text “Clove • Как работать”.
 
 ## Русский
 
-Неофициальная адаптация персонажа Clove из VALORANT для Astra. Модель VRM 1.0 содержит 54 кости Humanoid, 72 активных выражения, 17 цепочек физики и встроенные текстуры.
+[**Скачать Clove 1.1**](https://github.com/Gr1Zi/Clove-Astra-VRM/raw/refs/heads/main/Models/Clove.vrm.zip) · [Весь проект](https://github.com/Gr1Zi/Clove-Astra-VRM/archive/refs/heads/main.zip)
 
-По отчёту от 23 декабря 2026 года модель успешно установлена в Astra: движок ready, проверены пять эмоций, реакция губ на речь и физика волос и одежды. Отдельно выполнен прогон 5 514 кадров в three-vrm. Валидатор glTF: 0 ошибок и 0 предупреждений. Точное совпадение фонем и отслеживание лица камерой не проверялись; возможны локальные пересечения сеток.
+1. Распакуйте `Clove.vrm.zip`. Если скачали весь проект, этот архив находится в папке `Models`.
+2. В окне выбора аватара Astra импортируйте `Clove.vrm`, выберите Clove и дождитесь состояния `ready`.
+3. Включите физику волос и одежды. Проверьте мимику и реакцию губ на голос. При наклоне и приседании обратите внимание на подвеску рюкзака.
 
-Для установки скачайте VRM, импортируйте его через интерфейс аватаров Astra и выберите Clove. Для редактирования используйте Blender. Подробный отчёт доступен в [Tests](Tests/Clove-tests.html).
+В версии 1.1 подвеска учитывает коллайдеры рюкзака и талии. Проверены связи всех девяти коллайдеров, геометрия, скелет, веса и мимика. Снимки, видео, проба в Astra и прогон 5 514 кадров относятся к версии 1.0. Версия 1.1 пока не прошла повторный тест в Astra. При глубоких наклонах возможны пересечения сеток.
 
-## Credits
+Для просмотра отчёта распакуйте весь проект и откройте `Tests/Clove-tests.html` в браузере. Сохраните структуру папок. Для редактирования откройте `Source/Clove.blend` в Blender 5.3.1 с VRM Add-on 4.10.7. Кадр 0 задаёт Т-позу.
 
-Original model: **Clove | Valorant** by **ILilMitch**, Sketchfab, CC BY 4.0 according to source GLB metadata. Character and VALORANT belong to Riot Games. See [CREDITS.md](CREDITS.md). Not affiliated with or endorsed by Riot Games.
+### Credits and use · Авторство и использование
+
+Source model by [ILilMitch](https://sketchfab.com/ILilMitch). Clove and VALORANT belong to Riot Games. [Credits, source and usage settings](CREDITS.md).
+
+В метаданных исходника указана CC BY 4.0. Для готового аватара указаны личное некоммерческое использование, обязательное указание авторства и запрет дальнейшего распространения в настройках VRM. Подробности в [CREDITS.md](CREDITS.md).
